@@ -1,0 +1,51 @@
+# Smart Blind Glove for Visually Impaired Individuals
+
+## Overview
+The Smart Blind Glove is an assistive wearable device designed to help visually impaired individuals detect obstacles and navigate safely. The system uses an ultrasonic sensor for distance measurement and a buzzer for obstacle alerts.
+
+## Features
+- Real-time obstacle detection
+- Audio alert system
+- Portable and lightweight design
+- Cost-effective solution
+- Easy to use
+
+## Components Used
+- Ultrasonic Sensor (HC-SR04)
+- Buzzer
+- Microcontroller
+- Battery Supply
+- Connecting Circuitry
+
+## System Working
+1. Ultrasonic sensor continuously scans surroundings.
+2. Distance to obstacles is calculated.
+3. If an object is detected within a predefined range, the buzzer is activated.
+4. Alert intensity increases as the obstacle gets closer.
+
+## Circuit Diagram
+The system consists of:
+- Ultrasonic Sensor Interface
+- Microcontroller Unit
+- Buzzer Output Section
+- Power Supply Circuit
+
+## Applications
+- Navigation assistance
+- Obstacle detection
+- Mobility support for visually impaired users
+
+## Advantages
+- Affordable implementation
+- Portable design
+- Low power consumption
+- Increased user safety
+
+## Future Improvements
+- Voice feedback system
+- GPS integration
+- Bluetooth connectivity
+- Mobile application support
+
+## Author
+Advay Ajay Kapole
